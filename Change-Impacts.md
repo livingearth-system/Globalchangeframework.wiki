@@ -1,0 +1,2 @@
+# Impacts
+Impacts are the consequences of individual or collective changes in state (e.g., in one or more attributes relating to vegetation structure, floristics or biomass, water type and/or quality, urban configurations, termed herein as Environmental Descriptors; EDs).
